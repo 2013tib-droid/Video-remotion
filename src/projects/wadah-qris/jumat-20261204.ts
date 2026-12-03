@@ -255,7 +255,8 @@ const config = seriesConfig(
     // 03 — PELIPAT GANDA (hero): benih → batang → 7 tangkai → bulir; cap "1 → 700".
     {
       type: 'irisan',
-      transition: 'iris',
+      // Crossfade lembut: iris (lingkaran gelap menutup jendela krem dalam ±4 frame) terasa seperti kedip.
+      transition: 'fade',
       latar: C.emerald,
       eyebrow: 'QS. Al-Baqarah: 261',
       title: 'Allah melipatgandakan kebaikan.',
