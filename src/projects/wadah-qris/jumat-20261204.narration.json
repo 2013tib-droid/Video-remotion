@@ -1,0 +1,543 @@
+{
+ "clips": {
+  "e3138c0d": {
+   "src": "narration/wadahqris-jumat-20261204/e3138c0d.mp3",
+   "provider": "edge",
+   "duration": 5.64,
+   "words": [
+    {
+     "w": "Pernahkah",
+     "start": 0.19,
+     "end": 0.603
+    },
+    {
+     "w": "kamu",
+     "start": 0.603,
+     "end": 0.878
+    },
+    {
+     "w": "berpikir,",
+     "start": 0.878,
+     "end": 1.29
+    },
+    {
+     "w": "uang",
+     "start": 1.68,
+     "end": 1.942
+    },
+    {
+     "w": "yang",
+     "start": 1.942,
+     "end": 2.074
+    },
+    {
+     "w": "kecil",
+     "start": 2.074,
+     "end": 2.336
+    },
+    {
+     "w": "bagimu,",
+     "start": 2.336,
+     "end": 2.73
+    },
+    {
+     "w": "mungkin",
+     "start": 3.11,
+     "end": 3.387
+    },
+    {
+     "w": "sangat",
+     "start": 3.387,
+     "end": 3.663
+    },
+    {
+     "w": "berarti",
+     "start": 3.663,
+     "end": 4.078
+    },
+    {
+     "w": "bagi",
+     "start": 4.078,
+     "end": 4.355
+    },
+    {
+     "w": "orang",
+     "start": 4.355,
+     "end": 4.632
+    },
+    {
+     "w": "lain?",
+     "start": 4.632,
+     "end": 4.77
+    }
+   ]
+  },
+  "b23fbf55": {
+   "src": "narration/wadahqris-jumat-20261204/b23fbf55.mp3",
+   "provider": "edge",
+   "duration": 7.8,
+   "words": [
+    {
+     "w": "Hari",
+     "start": 0.29,
+     "end": 0.546
+    },
+    {
+     "w": "ini",
+     "start": 0.546,
+     "end": 0.801
+    },
+    {
+     "w": "adalah",
+     "start": 0.801,
+     "end": 1.184
+    },
+    {
+     "w": "Jumat.",
+     "start": 1.184,
+     "end": 1.44
+    },
+    {
+     "w": "Rasulullah",
+     "start": 2.55,
+     "end": 3.161
+    },
+    {
+     "w": "bersabda,",
+     "start": 3.161,
+     "end": 3.62
+    },
+    {
+     "w": "sebaik-baik",
+     "start": 4.04,
+     "end": 4.42
+    },
+    {
+     "w": "hari",
+     "start": 4.42,
+     "end": 4.674
+    },
+    {
+     "w": "yang",
+     "start": 4.674,
+     "end": 4.801
+    },
+    {
+     "w": "matahari",
+     "start": 4.801,
+     "end": 5.308
+    },
+    {
+     "w": "terbit",
+     "start": 5.308,
+     "end": 5.562
+    },
+    {
+     "w": "padanya",
+     "start": 5.562,
+     "end": 5.942
+    },
+    {
+     "w": "adalah",
+     "start": 5.942,
+     "end": 6.323
+    },
+    {
+     "w": "hari",
+     "start": 6.323,
+     "end": 6.576
+    },
+    {
+     "w": "Jumat.",
+     "start": 6.576,
+     "end": 6.83
+    }
+   ]
+  },
+  "909b25f3": {
+   "src": "narration/wadahqris-jumat-20261204/909b25f3.mp3",
+   "provider": "edge",
+   "duration": 7.488,
+   "words": [
+    {
+     "w": "Allah",
+     "start": 0.19,
+     "end": 0.456
+    },
+    {
+     "w": "mengumpamakan",
+     "start": 0.456,
+     "end": 1.12
+    },
+    {
+     "w": "harta",
+     "start": 1.12,
+     "end": 1.386
+    },
+    {
+     "w": "yang",
+     "start": 1.386,
+     "end": 1.519
+    },
+    {
+     "w": "diinfakkan",
+     "start": 1.519,
+     "end": 2.05
+    },
+    {
+     "w": "di",
+     "start": 2.05,
+     "end": 2.183
+    },
+    {
+     "w": "jalan-Nya",
+     "start": 2.183,
+     "end": 2.581
+    },
+    {
+     "w": "seperti",
+     "start": 2.581,
+     "end": 2.98
+    },
+    {
+     "w": "sebutir",
+     "start": 2.98,
+     "end": 3.379
+    },
+    {
+     "w": "benih",
+     "start": 3.379,
+     "end": 3.644
+    },
+    {
+     "w": "yang",
+     "start": 3.644,
+     "end": 3.777
+    },
+    {
+     "w": "menumbuhkan",
+     "start": 3.777,
+     "end": 4.309
+    },
+    {
+     "w": "tujuh",
+     "start": 4.309,
+     "end": 4.574
+    },
+    {
+     "w": "tangkai,",
+     "start": 4.574,
+     "end": 4.84
+    },
+    {
+     "w": "masing-masing",
+     "start": 5.24,
+     "end": 5.84
+    },
+    {
+     "w": "seratus",
+     "start": 5.84,
+     "end": 6.29
+    },
+    {
+     "w": "biji.",
+     "start": 6.29,
+     "end": 6.59
+    }
+   ]
+  },
+  "3acbeca7": {
+   "src": "narration/wadahqris-jumat-20261204/3acbeca7.mp3",
+   "provider": "edge",
+   "duration": 6.504,
+   "words": [
+    {
+     "w": "Tak",
+     "start": 0.24,
+     "end": 0.383
+    },
+    {
+     "w": "perlu",
+     "start": 0.383,
+     "end": 0.67
+    },
+    {
+     "w": "takut",
+     "start": 0.67,
+     "end": 0.957
+    },
+    {
+     "w": "kehilangan.",
+     "start": 0.957,
+     "end": 1.53
+    },
+    {
+     "w": "Rasulullah",
+     "start": 2.53,
+     "end": 3.147
+    },
+    {
+     "w": "bersabda,",
+     "start": 3.147,
+     "end": 3.61
+    },
+    {
+     "w": "sedekah",
+     "start": 4,
+     "end": 4.402
+    },
+    {
+     "w": "tidaklah",
+     "start": 4.402,
+     "end": 4.805
+    },
+    {
+     "w": "mengurangi",
+     "start": 4.805,
+     "end": 5.342
+    },
+    {
+     "w": "harta.",
+     "start": 5.342,
+     "end": 5.61
+    }
+   ]
+  },
+  "d91ec61e": {
+   "src": "narration/wadahqris-jumat-20261204/d91ec61e.mp3",
+   "provider": "edge",
+   "duration": 7.2,
+   "words": [
+    {
+     "w": "Sedikit",
+     "start": 0.2,
+     "end": 0.623
+    },
+    {
+     "w": "yang",
+     "start": 0.623,
+     "end": 0.764
+    },
+    {
+     "w": "kita",
+     "start": 0.764,
+     "end": 1.047
+    },
+    {
+     "w": "sisihkan,",
+     "start": 1.047,
+     "end": 1.47
+    },
+    {
+     "w": "bisa",
+     "start": 1.85,
+     "end": 2.104
+    },
+    {
+     "w": "menjadi",
+     "start": 2.104,
+     "end": 2.485
+    },
+    {
+     "w": "makanan",
+     "start": 2.485,
+     "end": 2.865
+    },
+    {
+     "w": "bagi",
+     "start": 2.865,
+     "end": 3.119
+    },
+    {
+     "w": "yang",
+     "start": 3.119,
+     "end": 3.246
+    },
+    {
+     "w": "lapar,",
+     "start": 3.246,
+     "end": 3.5
+    },
+    {
+     "w": "meringankan",
+     "start": 3.88,
+     "end": 4.46
+    },
+    {
+     "w": "beban,",
+     "start": 4.46,
+     "end": 4.75
+    },
+    {
+     "w": "dan",
+     "start": 5.11,
+     "end": 5.261
+    },
+    {
+     "w": "menumbuhkan",
+     "start": 5.261,
+     "end": 5.866
+    },
+    {
+     "w": "harapan.",
+     "start": 5.866,
+     "end": 6.32
+    }
+   ]
+  },
+  "191943d0": {
+   "src": "narration/wadahqris-jumat-20261204/191943d0.mp3",
+   "provider": "edge",
+   "duration": 8.808,
+   "words": [
+    {
+     "w": "Kini,",
+     "start": 0.23,
+     "end": 0.61
+    },
+    {
+     "w": "berbagi",
+     "start": 1,
+     "end": 1.41
+    },
+    {
+     "w": "kebaikan",
+     "start": 1.41,
+     "end": 1.82
+    },
+    {
+     "w": "bisa",
+     "start": 1.82,
+     "end": 2.093
+    },
+    {
+     "w": "lebih",
+     "start": 2.093,
+     "end": 2.367
+    },
+    {
+     "w": "mudah.",
+     "start": 2.367,
+     "end": 2.64
+    },
+    {
+     "w": "Melalui",
+     "start": 3.69,
+     "end": 4.287
+    },
+    {
+     "w": "WadahQRIS.id,",
+     "start": 4.287,
+     "end": 5.48
+    },
+    {
+     "w": "kamu",
+     "start": 5.9,
+     "end": 6.152
+    },
+    {
+     "w": "bisa",
+     "start": 6.152,
+     "end": 6.405
+    },
+    {
+     "w": "memulai",
+     "start": 6.405,
+     "end": 6.784
+    },
+    {
+     "w": "langkah",
+     "start": 6.784,
+     "end": 7.036
+    },
+    {
+     "w": "kecil",
+     "start": 7.036,
+     "end": 7.289
+    },
+    {
+     "w": "untuk",
+     "start": 7.289,
+     "end": 7.541
+    },
+    {
+     "w": "berbagi.",
+     "start": 7.541,
+     "end": 7.92
+    }
+   ]
+  },
+  "f2cd58f8": {
+   "src": "narration/wadahqris-jumat-20261204/f2cd58f8.mp3",
+   "provider": "edge",
+   "duration": 7.68,
+   "words": [
+    {
+     "w": "Jangan",
+     "start": 0.23,
+     "end": 0.523
+    },
+    {
+     "w": "menunggu",
+     "start": 0.523,
+     "end": 0.963
+    },
+    {
+     "w": "kaya",
+     "start": 0.963,
+     "end": 1.257
+    },
+    {
+     "w": "untuk",
+     "start": 1.257,
+     "end": 1.55
+    },
+    {
+     "w": "berbagi.",
+     "start": 1.55,
+     "end": 1.99
+    },
+    {
+     "w": "Mulailah",
+     "start": 3.02,
+     "end": 3.47
+    },
+    {
+     "w": "dari",
+     "start": 3.47,
+     "end": 3.77
+    },
+    {
+     "w": "yang",
+     "start": 3.77,
+     "end": 3.92
+    },
+    {
+     "w": "kamu",
+     "start": 3.92,
+     "end": 4.22
+    },
+    {
+     "w": "mampu.",
+     "start": 4.22,
+     "end": 4.52
+    },
+    {
+     "w": "Selamat",
+     "start": 5.57,
+     "end": 6.059
+    },
+    {
+     "w": "Jumat",
+     "start": 6.059,
+     "end": 6.384
+    },
+    {
+     "w": "berkah.",
+     "start": 6.384,
+     "end": 6.71
+    }
+   ]
+  }
+ }
+}
