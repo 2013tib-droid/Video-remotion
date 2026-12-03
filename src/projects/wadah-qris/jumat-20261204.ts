@@ -67,6 +67,82 @@ const tumbuh = (at: string | number, duration = 0.8, from: number | Vec2 = 0.01)
   { type: 'scale', to: 1, at, duration },
 ];
 
+/* ---------- Scene 1 (hook): uang kecil → hati bagi orang lain ---------- */
+const PUSAT: Vec2 = [500, 520];
+const hati = (cx: number, cy: number, k: number) =>
+  `M ${cx} ${cy - 60 * k} C ${cx - 40 * k} ${cy - 130 * k}, ${cx - 170 * k} ${cy - 100 * k}, ${cx - 150 * k} ${cy - 10 * k} C ${cx - 135 * k} ${cy + 60 * k}, ${cx - 40 * k} ${cy + 110 * k}, ${cx} ${cy + 150 * k} C ${cx + 40 * k} ${cy + 110 * k}, ${cx + 135 * k} ${cy + 60 * k}, ${cx + 150 * k} ${cy - 10 * k} C ${cx + 170 * k} ${cy - 100 * k}, ${cx + 40 * k} ${cy - 130 * k}, ${cx} ${cy - 60 * k} Z`;
+const sosok = (x: number, y: number, k: number, fill: string, at: string, dur: number): IrisanPart => ({
+  shape: 'group', hidden: true, showAt: at, origin: [x, y + 120 * k], motion: tumbuh(at, dur),
+  children: [
+    { shape: 'circle', x, y: y - 40 * k, r: 42 * k, fill, stroke: false, hatch: false },
+    { shape: 'path', d: `M ${x - 70 * k} ${y + 120 * k} C ${x - 70 * k} ${y + 10 * k}, ${x + 70 * k} ${y + 10 * k}, ${x + 70 * k} ${y + 120 * k} Z`, fill, stroke: false, hatch: false },
+  ],
+});
+const lingkar = (c: Vec2, r: number): Vec2[] => Array.from({ length: 16 }, (_, i) => toward(c, (i * 360) / 16, r));
+const hookParts: IrisanPart[] = [
+  // Cahaya lembut + sinar emas yang berputar pelan (gerak latar terus-menerus).
+  { shape: 'circle', x: 500, y: 520, r: 520, fill: C.emerald, stroke: false, hatch: false, opacity: 0.35 },
+  { shape: 'circle', x: 500, y: 520, r: 330, fill: C.gold, stroke: false, hatch: false, opacity: 0.1, origin: PUSAT,
+    motion: [{ type: 'scale', to: 1.25, at: 'kecil', duration: 1.5 }, { type: 'fade', to: 0.2, at: 'berarti', duration: 0.6 }] },
+  { id: 'sinar', shape: 'group', origin: PUSAT, motion: [{ type: 'spin', speed: 0.05 }],
+    children: Array.from({ length: 12 }, (_, i): IrisanPart => ({
+      shape: 'poly', points: [PUSAT, toward(PUSAT, i * 30 - 4, 640), toward(PUSAT, i * 30 + 4, 640)],
+      fill: C.gold, stroke: false, hatch: false, opacity: 0.09,
+    })) },
+  // Butiran emas jatuh pelan.
+  ...[
+    [[130, -80], [190, 1080]],
+    [[330, -160], [300, 1080]],
+    [[690, -120], [720, 1080]],
+    [[880, -60], [830, 1080]],
+  ].map((path, i): IrisanPart => ({
+    shape: 'flow', path: path as Vec2[], count: 5, size: 7 + (i % 2) * 3, speed: 0.18 + i * 0.03, fill: C.softGold, opacity: 0.55,
+  })),
+  // Koin emas melompat keluar dari balik uang saat "berpikir", melayang, lalu memudar saat "kecil".
+  ...([[-330, -250], [320, -270], [-300, 240], [340, 230]] as Vec2[]).map((to, i): IrisanPart => ({
+    shape: 'group', origin: PUSAT,
+    motion: [
+      { type: 'scale', to: 0.01, at: 0, duration: 0.01 },
+      { type: 'scale', to: 1, at: 'berpikir', duration: 0.35 + i * 0.08 },
+      { type: 'move', to, at: 'berpikir', duration: 0.5 + i * 0.08 },
+      { type: 'fade', to: 0, at: 'kecil', duration: 0.5 },
+      { type: 'bob', amount: 8, period: 1.6 + i * 0.25 },
+    ],
+    children: [
+      { shape: 'circle', x: 500, y: 520, r: 46, fill: C.gold, stroke: '#B8892B', strokeWidth: 5, hatch: false, glow: true },
+      { shape: 'circle', x: 500, y: 520, r: 30, fill: 'none', stroke: '#B8892B', strokeWidth: 3, hatch: false },
+    ],
+  })),
+  // Uang kertas emas: masuk membesar, berbalik saat "uang", mengecil saat "kecil", lenyap saat "berarti".
+  { id: 'uang', shape: 'group', origin: PUSAT, hideAt: 'berarti',
+    motion: [
+      { type: 'scale', to: 0.4, at: 0, duration: 0.01 },
+      { type: 'scale', to: 1, at: 0.02, duration: 0.45 },
+      { type: 'scale', to: [0.04, 1], at: 'uang', duration: 0.16 },
+      { type: 'scale', to: 1, at: 1.86, duration: 0.18 },
+      { type: 'scale', to: 0.24, at: 'kecil', duration: 0.9 },
+      { type: 'move', to: [0, -40], at: 'kecil', duration: 0.9 },
+      { type: 'bob', amount: 6, period: 2.2 },
+    ],
+    children: [
+      { shape: 'rect', x: 90, y: 345, w: 820, h: 350, r: 30, fill: C.emerald, stroke: C.gold, strokeWidth: 8, hatch: false, glow: true },
+      { shape: 'rect', x: 122, y: 377, w: 756, h: 286, r: 18, fill: 'none', stroke: C.softGold, strokeWidth: 3, hatch: false, opacity: 0.7 },
+      { shape: 'circle', x: 190, y: 430, r: 34, fill: 'none', stroke: C.softGold, strokeWidth: 4, hatch: false, opacity: 0.7 },
+      { shape: 'circle', x: 810, y: 610, r: 34, fill: 'none', stroke: C.softGold, strokeWidth: 4, hatch: false, opacity: 0.7 },
+    ] },
+  // Hati emas tumbuh dari uang saat "berarti", dikelilingi kilau.
+  { id: 'hati', shape: 'path', d: hati(500, 480, 1.25), fill: C.gold, stroke: '#B8892B', strokeWidth: 5, hatch: false, glow: true,
+    hidden: true, showAt: 'berarti', origin: [500, 500],
+    motion: [...(tumbuh('berarti', 0.55) ?? []), { type: 'bob', amount: 5, period: 1.8 }] },
+  { shape: 'path', d: hati(470, 440, 0.35), fill: C.cream, stroke: false, hatch: false, opacity: 0.55, hidden: true, showAt: 'berarti',
+    origin: [500, 500], motion: [...(tumbuh('berarti', 0.55) ?? []), { type: 'bob', amount: 5, period: 1.8 }] },
+  { shape: 'flow', path: lingkar([500, 500], 250), closed: true, count: 12, size: 9, speed: 0.12, fill: C.softGold, at: 'berarti' },
+  // "Orang lain": tiga sosok muncul bergiliran mengelilingi hati.
+  sosok(220, 800, 0.9, C.softGold, 'orang', 0.4),
+  sosok(500, 830, 1.05, C.cream, 'orang', 0.6),
+  sosok(780, 800, 0.9, C.softGold, 'orang', 0.8),
+];
+
 /* ---------- Scene 2: matahari terbit di balik masjid, dalam jendela mihrab ---------- */
 const jumatParts: IrisanPart[] = [
   // Jendela: dari deep emerald berubah menjadi krem (transisi warna di dalam ilustrasi).
@@ -224,17 +300,19 @@ const config = seriesConfig(
     legibility: 'mobile',
   },
   [
-    // 01 — HOOK: Rp5.000 emas memenuhi layar sejak frame pertama, lalu dua pesan bergantian; kamera mundur pelan.
+    // 01 — HOOK (irisan): uang Rp5.000 menghentak sejak frame 0 di atas sinar berputar + butiran emas jatuh; berbalik
+    // saat "uang", mengecil jadi label saat "kecil", berubah jadi hati bercahaya saat "berarti", sosok muncul saat "orang".
     {
-      type: 'words',
-      background: 'gradient',
-      camera: 'zoomOut',
-      words: [
-        { text: 'Rp5.000', highlight: true, at: 0 },
-        { text: 'Kecil bagimu.', at: 'kecil' },
-        { text: 'Berarti bagi mereka.', highlight: true, at: 'berarti' },
-      ],
-      flash: false,
+      type: 'irisan',
+      latar: C.deep,
+      camera: 'none',
+      title: 'Kecil bagimu, berarti bagi mereka.',
+      highlight: 'berarti bagi mereka.',
+      size: [1000, 1000],
+      parts: hookParts,
+      shots: [{ ...bingkai(620, 60, 980), zoom: 0.95 }, { ...bingkai(620, 60, 980), at: 'kecil', duration: 1.6 }],
+      stamp: { text: 'Rp5.000', color: C.gold, rotate: -3, target: [500, 520], at: 0, hideAt: 'kecil' },
+      labels: [{ target: [500, 430], text: 'Rp5.000', at: 'kecil', hideAt: 'berarti', side: 'right' }],
       narration: 'Pernahkah kamu berpikir, uang yang kecil bagimu, mungkin sangat berarti bagi orang lain?',
       emphasis: ['sangat berarti'],
     },
